@@ -1,0 +1,13 @@
+<!-- 
+Intro of JavaScript in Web development
+-->
+
+<html>
+<body>
+<h1>Hello World</h1>
+<script>
+    var n =5;
+    console.log(n);
+</script>
+</body>
+</html>
